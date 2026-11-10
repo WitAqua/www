@@ -81,7 +81,7 @@ export function SiteFooter() {
               </li>
               <li>
                 <Link
-                  href="https://gerrit.witaqua.org"
+                  href="https://review.witaqua.org"
                   className="text-muted-foreground hover:text-[#00d5bc] transition-colors duration-300"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -106,30 +106,6 @@ export function SiteFooter() {
               {language === "en" ? "Developers" : "開発者"}
             </h3>
             <ul className="flex flex-col items-center gap-2 md:items-start">
-              <li>
-                <Link
-                  href="https://wiki.witaqua.org/developers/maintainership/requirements"
-                  className="text-muted-foreground hover:text-[#00d5bc] transition-colors duration-300"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {language === "en"
-                    ? "Maintainership Requirements"
-                    : "メンテナー資格要件"}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="https://wiki.witaqua.org/developers/maintainership/apply"
-                  className="text-muted-foreground hover:text-[#00d5bc] transition-colors duration-300"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {language === "en"
-                    ? "Become a Maintainer"
-                    : "メンテナーになる"}
-                </Link>
-              </li>
               <li>
                 <Link
                   href="https://wiki.witaqua.org/developers/maintainership/code-of-conduct-and-guidelines"
