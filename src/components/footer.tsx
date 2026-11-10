@@ -73,6 +73,14 @@ export function SiteFooter() {
               </li>
               <li>
                 <Link
+                  href={localizedHref("/legal")}
+                  className="text-muted-foreground hover:text-[#00d5bc] transition-colors duration-300"
+                >
+                  Legal
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="https://gerrit.witaqua.org"
                   className="text-muted-foreground hover:text-[#00d5bc] transition-colors duration-300"
                   target="_blank"
