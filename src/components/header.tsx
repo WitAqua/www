@@ -67,6 +67,12 @@ export function SiteHeader() {
             Wiki
           </Link>
           <Link
+            href={localizedHref("/legal")}
+            className="hover:text-[#00d5bc] transition-colors duration-300"
+          >
+            Legal
+          </Link>
+          <Link
             href={localizedHref("/about")}
             className="hover:text-[#00d5bc] transition-colors duration-300"
           >
