@@ -24,6 +24,30 @@
       "serverId": "5a06c6fe-ecb2-400e-bcbd-78c9ba895894"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b44c0ef_8297a78e",
+        "filename": "src/components/legal.tsx",
+        "patchSetId": 2
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1000009
+      },
+      "writtenOn": "2026-11-15T13:49:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eddf36aa_4af9dccf",
+      "range": {
+        "startLine": 74,
+        "startChar": 46,
+        "endLine": 74,
+        "endChar": 48
+      },
+      "revId": "62c52a5cc6f006e423a9887f0455536b5139a88a",
+      "serverId": "5a06c6fe-ecb2-400e-bcbd-78c9ba895894"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "16f6b78c_7665f7c4",
@@ -37,6 +61,30 @@
       "writtenOn": "2026-11-15T04:31:06Z",
       "side": 1,
       "message": "通信事業者",
+      "range": {
+        "startLine": 118,
+        "startChar": 41,
+        "endLine": 118,
+        "endChar": 45
+      },
+      "revId": "62c52a5cc6f006e423a9887f0455536b5139a88a",
+      "serverId": "5a06c6fe-ecb2-400e-bcbd-78c9ba895894"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ca57c503_a4a85a28",
+        "filename": "src/components/legal.tsx",
+        "patchSetId": 2
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1000009
+      },
+      "writtenOn": "2026-11-15T13:49:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "16f6b78c_7665f7c4",
       "range": {
         "startLine": 118,
         "startChar": 41,
